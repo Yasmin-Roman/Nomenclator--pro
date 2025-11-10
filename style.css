@@ -1,0 +1,122 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.game-container {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+}
+
+h1 {
+    color: #4a148c; /* Un tono púrpura químico */
+}
+
+/* --- ESTILOS DEL JUEGO 1 --- */
+#formula-display {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #f0e6ff;
+    padding: 1.5rem;
+    border-radius: 8px;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #333;
+    margin: 1.5rem 0;
+}
+
+/* --- ESTILOS DEL JUEGO 2 --- */
+#name-display {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0e6ff;
+    padding: 1.5rem;
+    border-radius: 8px;
+    font-size: 1.8rem; /* Ajustado para nombres largos */
+    font-weight: bold;
+    color: #333;
+    margin: 1.5rem 0;
+}
+
+#compound-type {
+    font-style: italic;
+    color: #555;
+    font-size: 1.1rem;
+}
+
+.answer-section {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 1.5rem;
+}
+
+#answer-input {
+    flex-grow: 1;
+    padding: 0.8rem;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.btn {
+    background-color: #673ab7;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #512da8;
+}
+
+#next-btn {
+    background-color: #28a745;
+    display: none; 
+    margin-top: 1rem;
+}
+
+#next-btn:hover {
+    background-color: #218838;
+}
+
+/* --- NUEVOS ESTILOS DEL TIMER --- */
+#timer {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+    margin-top: 1rem;
+    padding: 10px;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+    transition: background-color 0.5s, color 0.5s;
+}
+
+#timer.timer-danger {
+    background-color: #d9534f; /* Rojo de peligro */
+    color: white;
+}
+
+/* Clases para retroalimentación */
+#feedback-container.correct #feedback-text {
+    color: #28a745;
+    font-weight: bold;
+}
+
+#feedback-container.incorrect #feedback-text {
+    color: #d9534f;
+    font-weight: bold;
+}

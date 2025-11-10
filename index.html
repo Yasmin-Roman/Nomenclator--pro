@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nomenclator Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1>⚛️ Nomenclator Pro</h1>
+        <p>Escribe el nombre correcto para la siguiente fórmula (¡20s!)</p>
+        
+        <div id="score-board">
+            Aciertos: <span id="score">0</span> / <span id="attempts">0</span>
+        </div>
+
+        <div id="timer">Tiempo: <span id="time-left">20</span>s</div>
+
+        <div id="question-container">
+            <p id="compound-type"></p>
+            <h2 id="formula-display"></h2>
+        </div>
+
+        <div class="answer-section">
+            <input type="text" id="answer-input" placeholder="Escribe el nombre aquí...">
+            <button id="check-btn" class="btn">Verificar</button>
+        </div>
+
+        <div id="feedback-container">
+            <p id="feedback-text"></p>
+        </div>
+
+        <button id="next-btn" class="btn">Siguiente</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
