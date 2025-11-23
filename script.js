@@ -1,4 +1,4 @@
-// --- Base de Datos de Compuestos (Ampliada) ---
+3// --- Base de Datos de Compuestos (Ampliada) ---
 const allCompounds = [
     { formula: "Fe2O3", type: "Óxido Metálico", names: ["oxido de hierro (iii)", "trioxido de dihierro", "oxido ferrico"] },
     { formula: "FeO", type: "Óxido Metálico", names: ["oxido de hierro (ii)", "monoxido de hierro", "oxido ferroso"] },
@@ -28,7 +28,7 @@ function formatFormulaHTML(formula) {
 
 // --- Constantes y Variables del Juego ---
 const TOTAL_QUESTIONS = 10;
-const TIME_LIMIT = 20;
+const TIME_LIMIT = 30;
 let compounds = []; // Aquí guardaremos las 10 preguntas de esta ronda
 let currentCompoundIndex = 0;
 let score = 0;
@@ -194,4 +194,5 @@ answerInputEl.addEventListener('keypress', function(e) {
     if (e.key === 'Enter' && !answerInputEl.disabled) {
         checkAnswer();
     }
+
 });
